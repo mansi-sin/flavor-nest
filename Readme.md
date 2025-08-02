@@ -9,7 +9,7 @@ This project demonstrates fundamental web development skills including semantic 
 ## 🚀 Live Demo
 
 View the live website hosted on GitHub Pages:  
-[https://mansi-sin.github.io/fresh_website/](https://mansi-sin.github.io/fresh_website/)
+[https://mansi-sin.github.io/flavor_nest/](https://mansi-sin.github.io/flavor_nest/)
 
 ---
 
